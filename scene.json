@@ -1,0 +1,60 @@
+{
+  "splats": [
+    {
+      "filename": "cozy-living-room-backyard.spz",
+      "transform": {
+        "translation": [
+          0,
+          0.9052557349205017,
+          0
+        ],
+        "rotation": [
+          180,
+          0,
+          0
+        ],
+        "quaternion": [
+          1,
+          0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": 1.330182433128357
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "filename": "dogglb.glb",
+      "originalFilename": "dog.glb",
+      "mimeType": "model/gltf-binary",
+      "transform": {
+        "translation": [
+          0,
+          0.086,
+          -0.907
+        ],
+        "rotation": [
+          -180,
+          0,
+          -180
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "scale": [
+          0.455,
+          0.455,
+          0.455
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "exportTimestamp": "2026-03-23T22:30:51.670Z",
+    "spzExportVersion": 3
+  }
+}
